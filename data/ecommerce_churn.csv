@@ -1,0 +1,1201 @@
+Customer_ID,Customer_Age,Membership_Duration,Purchase_Frequency,Average_Order_Value,Days_Since_Last_Purchase,Return_Rate,Complaint_Count,Membership_Tier,Customer_Feedback,Churn
+C0001,29,24,13,73.01,33,0.223,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0002,24,10,0,74.46,330,0.365,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0003,46,18,25,148.86,43,0.168,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0004,28,58,5,55.31,21,0.001,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0005,50,13,20,171.63,24,0.246,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0006,23,45,19,93.17,25,0.219,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0007,64,9,5,208.78,47,0.224,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0008,32,22,7,105.39,224,0.669,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0009,49,36,23,245.58,57,0.086,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0010,68,33,9,145.39,43,0.223,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0011,28,16,28,135.54,19,0.073,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0012,40,10,5,113.48,92,0.656,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0013,43,6,2,110.92,153,0.177,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0014,51,54,11,154.85,10,0.23,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0015,63,52,4,154.71,56,0.035,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0016,51,57,16,58.79,12,0.056,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0017,46,43,27,127.78,33,0.14,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0018,21,29,12,219.19,56,0.191,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0019,34,59,25,219.79,7,0.155,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0020,52,52,13,60.84,17,0.058,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0021,30,36,18,59.05,58,0.0,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0022,58,46,8,95.17,10,0.189,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0023,56,51,25,223.7,31,0.246,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0024,32,55,19,67.07,6,0.202,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0025,46,31,16,191.2,17,0.115,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0026,46,23,5,70.33,154,0.166,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0027,28,55,28,170.86,37,0.102,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0028,69,10,23,114.77,18,0.131,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0029,49,25,21,205.67,26,0.119,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0030,19,57,14,89.07,49,0.112,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0031,64,46,12,174.23,54,0.194,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0032,31,16,19,89.49,16,0.132,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0033,37,59,5,189.87,8,0.079,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0034,39,14,3,61.35,157,0.428,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0035,28,19,7,23.98,90,0.599,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0036,44,22,4,47.4,318,0.624,5,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0037,20,32,15,164.65,32,0.057,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0038,34,39,11,66.69,24,0.037,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0039,61,20,12,129.78,16,0.163,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0040,45,37,15,73.78,11,0.17,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0041,46,26,29,187.07,32,0.188,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0042,38,51,12,199.36,6,0.126,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0043,64,10,13,62.22,59,0.224,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0044,33,13,6,34.12,200,0.654,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0045,54,43,5,211.07,33,0.202,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0046,37,27,19,236.59,18,0.159,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0047,23,23,23,147.84,37,0.076,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0048,36,19,10,239.56,13,0.246,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0049,22,15,5,152.49,10,0.069,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0050,20,51,4,122.78,37,0.051,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0051,18,20,4,82.77,250,0.333,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0052,55,17,2,39.2,364,0.355,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0053,32,15,6,34.6,243,0.268,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0054,51,11,7,113.81,158,0.472,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0055,52,35,5,217.82,25,0.139,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0056,66,13,2,108.75,199,0.169,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0057,42,34,17,124.74,39,0.124,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0058,41,13,5,109.99,10,0.008,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0059,29,49,18,143.3,20,0.153,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0060,35,50,15,160.28,7,0.179,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0061,32,48,8,90.05,56,0.104,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0062,61,49,23,206.73,16,0.189,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0063,33,15,2,55.6,109,0.205,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0064,44,22,27,110.15,29,0.055,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0065,25,53,24,62.43,12,0.04,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0066,63,16,13,90.16,17,0.093,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0067,42,18,17,239.35,48,0.212,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0068,34,11,0,33.23,279,0.155,4,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0069,46,16,8,75.46,26,0.096,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0070,70,9,6,43.75,118,0.327,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0071,25,16,6,49.99,231,0.468,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0072,32,49,17,47.38,58,0.06,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0073,44,11,5,107.86,47,0.042,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0074,63,10,6,89.61,100,0.351,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0075,67,21,15,155.86,21,0.154,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0076,69,9,25,114.88,42,0.245,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0077,24,13,5,40.41,284,0.565,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0078,20,53,9,242.76,54,0.176,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0079,46,31,7,119.24,34,0.056,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0080,61,17,16,94.23,7,0.065,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0081,70,13,6,30.99,183,0.496,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0082,41,42,25,136.13,35,0.08,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0083,20,30,17,199.5,15,0.042,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0084,37,23,19,83.26,1,0.066,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0085,63,24,7,188.95,26,0.009,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0086,32,28,27,44.44,35,0.176,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0087,42,43,28,127.98,25,0.123,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0088,47,59,4,202.93,42,0.024,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0089,31,3,5,80.98,337,0.416,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0090,24,31,7,158.38,59,0.026,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0091,34,11,23,83.05,15,0.153,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0092,61,9,21,195.82,22,0.024,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0093,37,5,2,34.72,332,0.464,7,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0094,53,56,6,219.03,6,0.005,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0095,26,17,1,28.98,108,0.171,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0096,55,39,16,223.62,15,0.223,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0097,65,22,19,114.03,24,0.18,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0098,39,48,8,191.76,21,0.018,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0099,70,48,7,107.04,7,0.205,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0100,70,58,24,230.24,57,0.123,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0101,19,21,11,66.59,29,0.212,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0102,41,7,22,77.49,32,0.15,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0103,25,39,17,143.54,32,0.17,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0104,28,13,10,57.21,53,0.248,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0105,30,3,1,94.16,103,0.275,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0106,34,47,9,238.19,5,0.156,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0107,25,13,15,245.06,4,0.115,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0108,38,6,6,75.4,101,0.485,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0109,35,37,20,233.89,18,0.004,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0110,47,41,16,154.41,35,0.03,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0111,35,52,26,96.65,17,0.162,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0112,63,35,17,187.5,50,0.142,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0113,64,20,5,52.78,113,0.322,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0114,48,4,0,57.21,260,0.404,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0115,55,44,18,95.66,24,0.117,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0116,49,12,7,53.88,325,0.625,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0117,28,10,7,115.21,301,0.661,5,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0118,62,29,12,63.87,54,0.156,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0119,42,7,7,79.74,278,0.625,2,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0120,50,27,18,249.89,5,0.196,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0121,55,23,7,24.96,93,0.662,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0122,58,14,2,45.71,191,0.285,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0123,25,49,8,147.04,37,0.098,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0124,28,14,16,103.01,37,0.222,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0125,39,42,23,71.77,3,0.06,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0126,68,15,26,99.78,35,0.07,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0127,41,10,5,62.38,317,0.461,1,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0128,58,13,7,54.21,93,0.337,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0129,34,33,18,153.33,28,0.104,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0130,29,33,14,56.27,30,0.057,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0131,63,47,4,43.79,18,0.058,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0132,49,48,24,61.49,58,0.225,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0133,32,26,6,126.2,52,0.208,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0134,33,29,20,235.97,36,0.138,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0135,39,20,4,96.22,90,0.436,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0136,45,45,17,208.38,26,0.119,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0137,37,7,25,137.94,48,0.098,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0138,50,13,26,115.95,40,0.229,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0139,27,53,11,62.76,17,0.031,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0140,57,18,1,56.33,192,0.476,2,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0141,49,1,5,99.39,274,0.555,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0142,67,42,6,75.3,57,0.125,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0143,50,32,8,147.57,8,0.114,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0144,19,34,12,142.35,53,0.13,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0145,50,8,9,171.27,56,0.035,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0146,50,49,28,238.7,31,0.128,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0147,58,18,25,161.75,59,0.061,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0148,30,50,5,153.45,58,0.046,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0149,47,15,16,50.57,12,0.016,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0150,50,41,8,53.21,48,0.191,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0151,30,21,6,65.04,245,0.546,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0152,69,59,11,46.82,44,0.157,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0153,43,32,26,196.1,19,0.182,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0154,39,39,4,191.9,10,0.17,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0155,56,5,6,38.64,105,0.507,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0156,19,6,15,215.58,12,0.097,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0157,55,37,26,72.51,20,0.094,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0158,56,5,5,40.41,351,0.156,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0159,43,34,10,92.29,48,0.124,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0160,63,12,18,118.18,41,0.212,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0161,67,54,25,93.48,7,0.219,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0162,32,8,27,142.68,52,0.043,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0163,51,25,14,125.56,54,0.034,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0164,59,25,25,247.18,58,0.158,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0165,61,58,29,51.74,14,0.075,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0166,66,12,7,62.71,56,0.337,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0167,57,40,6,51.09,7,0.222,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0168,28,40,23,171.43,29,0.057,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0169,20,54,17,51.45,10,0.232,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0170,23,44,6,215.65,29,0.179,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0171,26,32,4,147.51,9,0.191,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0172,23,31,29,150.67,36,0.05,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0173,26,19,24,157.93,48,0.059,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0174,56,22,18,75.87,10,0.13,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0175,48,23,4,81.51,19,0.043,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0176,49,50,20,106.95,56,0.076,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0177,58,57,5,164.63,31,0.08,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0178,67,34,23,84.12,17,0.04,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0179,29,11,6,86.33,291,0.337,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0180,25,58,11,243.72,45,0.197,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0181,25,32,19,44.62,33,0.042,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0182,67,23,22,208.57,34,0.007,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0183,45,17,1,92.81,336,0.469,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0184,37,17,4,80.03,354,0.308,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0185,64,55,6,68.48,9,0.083,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0186,24,6,8,70.58,7,0.03,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0187,28,14,0,117.54,271,0.179,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0188,37,50,15,174.99,19,0.227,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0189,33,25,23,204.38,39,0.196,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0190,21,57,16,236.87,6,0.156,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0191,23,28,23,185.3,50,0.079,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0192,39,21,1,109.74,81,0.171,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0193,43,5,2,31.94,346,0.512,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0194,20,46,7,216.86,12,0.17,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0195,58,46,22,83.95,58,0.181,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0196,59,10,25,55.23,42,0.241,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0197,31,6,22,187.69,13,0.065,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0198,28,10,1,67.34,191,0.435,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0199,35,2,6,105.45,166,0.36,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0200,29,16,6,54.0,125,0.46,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0201,40,50,16,58.99,20,0.198,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0202,29,46,16,239.05,50,0.048,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0203,30,34,28,94.3,36,0.065,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0204,42,22,4,104.75,102,0.342,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0205,62,10,23,124.47,24,0.083,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0206,68,16,18,50.76,5,0.215,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0207,36,56,24,144.27,37,0.118,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0208,63,26,16,65.9,12,0.2,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0209,53,40,25,124.2,58,0.145,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0210,62,17,14,113.65,35,0.193,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0211,25,31,22,202.3,40,0.083,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0212,46,56,11,208.67,54,0.208,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0213,70,24,23,72.22,2,0.069,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0214,49,50,11,116.98,50,0.137,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0215,68,12,13,118.4,41,0.054,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0216,61,52,29,71.8,45,0.119,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0217,35,12,19,207.68,39,0.08,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0218,23,31,22,188.52,42,0.067,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0219,35,45,29,79.98,9,0.242,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0220,36,15,5,91.92,202,0.368,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0221,39,26,14,62.22,47,0.197,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0222,54,19,16,171.92,5,0.246,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0223,49,9,12,65.49,12,0.005,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0224,58,28,23,247.05,1,0.175,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0225,20,47,27,203.94,44,0.063,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0226,45,25,22,121.95,22,0.01,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0227,27,9,1,50.28,131,0.323,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0228,68,55,10,231.38,51,0.234,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0229,52,17,6,76.44,222,0.673,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0230,46,50,15,76.64,16,0.147,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0231,32,3,3,36.63,247,0.276,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0232,50,13,26,217.06,51,0.218,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0233,24,46,17,175.28,3,0.021,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0234,29,53,14,176.65,23,0.17,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0235,66,24,29,222.03,42,0.17,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0236,47,53,13,227.73,59,0.167,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0237,38,44,14,233.16,18,0.236,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0238,48,51,9,59.92,26,0.206,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0239,41,33,5,154.27,13,0.01,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0240,37,51,14,195.51,58,0.118,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0241,54,23,4,82.34,250,0.428,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0242,21,18,5,80.25,151,0.167,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0243,45,11,2,68.98,319,0.222,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0244,61,40,23,207.46,23,0.096,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0245,37,42,9,191.22,3,0.108,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0246,41,19,3,71.93,151,0.383,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0247,67,8,13,137.4,25,0.022,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0248,66,12,5,100.52,94,0.353,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0249,68,10,6,38.58,139,0.557,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0250,49,8,5,28.5,312,0.581,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0251,58,45,11,124.07,27,0.208,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0252,53,41,23,155.47,52,0.09,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0253,70,5,6,63.77,298,0.262,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0254,51,34,18,179.33,25,0.102,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0255,53,29,27,215.62,24,0.094,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0256,19,29,10,85.25,8,0.231,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0257,32,9,7,113.29,303,0.565,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0258,51,9,10,218.82,46,0.027,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0259,53,8,7,72.89,37,0.027,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0260,23,39,28,244.7,30,0.107,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0261,56,54,15,216.93,53,0.025,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0262,59,8,7,23.67,189,0.274,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0263,68,58,9,246.1,53,0.036,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0264,68,57,17,60.45,16,0.131,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0265,29,20,5,112.05,89,0.189,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0266,20,50,14,174.03,44,0.079,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0267,62,10,22,113.5,21,0.169,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0268,35,36,24,234.96,36,0.121,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0269,57,58,8,53.78,40,0.245,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0270,38,46,17,155.38,39,0.219,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0271,32,3,1,117.25,111,0.197,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0272,50,13,7,71.8,157,0.665,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0273,52,3,5,81.42,344,0.358,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0274,43,18,7,43.66,204,0.467,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0275,25,45,16,217.17,53,0.205,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0276,53,12,28,80.94,45,0.032,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0277,65,6,7,27.49,276,0.544,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0278,47,43,25,158.16,50,0.065,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0279,40,26,28,200.06,4,0.181,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0280,59,23,5,43.98,160,0.23,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0281,61,8,0,39.5,95,0.596,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0282,31,56,7,159.45,11,0.227,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0283,31,27,14,222.22,17,0.077,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0284,19,52,20,130.74,50,0.244,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0285,54,9,10,242.98,21,0.07,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0286,22,33,17,134.97,57,0.238,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0287,55,17,29,69.98,26,0.013,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0288,62,43,14,121.78,43,0.177,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0289,58,56,25,239.86,48,0.133,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0290,64,41,12,107.14,44,0.119,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0291,31,52,26,222.3,45,0.056,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0292,56,46,16,225.06,27,0.176,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0293,42,11,6,104.4,335,0.624,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0294,37,18,21,57.48,55,0.138,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0295,19,28,14,192.16,26,0.063,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0296,56,55,18,105.42,53,0.239,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0297,23,1,5,64.91,45,0.642,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0298,34,42,29,132.96,31,0.05,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0299,42,30,28,141.91,48,0.061,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0300,45,53,25,203.36,47,0.104,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0301,19,32,22,120.3,6,0.058,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0302,52,56,4,133.06,44,0.123,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0303,54,19,7,119.0,8,0.218,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0304,22,53,17,117.14,7,0.178,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0305,18,52,17,150.45,34,0.145,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0306,57,23,3,116.63,314,0.436,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0307,29,41,20,115.97,53,0.173,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0308,53,44,6,150.09,14,0.042,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0309,62,1,5,80.08,277,0.454,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0310,40,27,17,96.58,43,0.063,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0311,64,26,23,98.28,52,0.104,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0312,48,59,16,236.02,9,0.088,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0313,28,26,18,191.94,10,0.215,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0314,27,3,1,68.2,267,0.373,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0315,20,9,1,95.78,257,0.259,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0316,31,21,28,46.15,6,0.036,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0317,33,36,22,169.8,19,0.176,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0318,27,47,9,147.0,43,0.226,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0319,46,15,13,154.61,41,0.109,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0320,27,37,18,115.48,53,0.122,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0321,29,39,24,57.11,29,0.232,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0322,47,14,25,80.6,6,0.13,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0323,58,22,23,239.66,59,0.122,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0324,18,16,29,125.83,25,0.145,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0325,22,12,6,54.33,360,0.423,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0326,37,15,26,51.07,24,0.027,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0327,25,27,28,47.89,25,0.205,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0328,60,22,13,190.61,16,0.109,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0329,29,9,10,153.0,52,0.018,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0330,18,53,25,146.83,16,0.197,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0331,37,57,20,91.06,6,0.094,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0332,45,12,2,57.7,88,0.513,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0333,60,30,20,75.33,21,0.158,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0334,54,26,12,79.89,4,0.22,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0335,64,42,13,136.75,34,0.222,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0336,54,43,13,100.12,28,0.239,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0337,29,3,7,77.57,329,0.353,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0338,54,6,10,175.5,41,0.001,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0339,66,30,19,176.7,28,0.095,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0340,66,56,21,213.15,17,0.205,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0341,61,41,9,127.72,14,0.092,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0342,45,22,23,55.35,7,0.15,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0343,64,46,4,97.47,22,0.152,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0344,32,29,4,245.8,51,0.091,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0345,23,7,15,165.21,1,0.226,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0346,61,45,24,189.04,29,0.126,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0347,37,20,5,41.55,52,0.116,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0348,67,37,7,148.82,31,0.249,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0349,31,44,20,47.88,30,0.123,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0350,19,11,7,159.54,57,0.045,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0351,26,6,14,233.36,15,0.128,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0352,54,15,5,50.1,131,0.46,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0353,37,28,29,153.52,35,0.194,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0354,43,44,7,136.22,50,0.197,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0355,46,22,4,238.45,30,0.177,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0356,18,39,10,181.46,34,0.064,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0357,52,46,21,53.63,42,0.216,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0358,23,34,12,137.8,11,0.223,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0359,54,3,7,52.62,105,0.546,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0360,70,18,11,138.66,24,0.033,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0361,22,11,27,135.65,35,0.244,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0362,50,11,22,162.25,39,0.217,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0363,66,25,7,114.92,8,0.223,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0364,68,57,21,74.5,51,0.222,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0365,31,20,4,40.35,356,0.159,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0366,29,8,14,214.34,13,0.162,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0367,59,8,4,62.55,307,0.595,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0368,37,23,5,76.54,141,0.61,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0369,70,17,21,236.46,51,0.186,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0370,67,53,19,231.56,23,0.126,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0371,41,52,6,83.96,12,0.162,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0372,60,50,18,48.28,49,0.126,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0373,51,6,7,195.67,30,0.123,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0374,42,22,8,213.8,31,0.043,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0375,67,8,20,243.25,28,0.07,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0376,46,31,10,226.87,22,0.04,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0377,56,21,0,58.8,304,0.412,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0378,48,41,17,151.31,28,0.243,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0379,64,14,1,33.37,98,0.192,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0380,60,37,19,91.8,25,0.067,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0381,67,9,10,136.52,44,0.148,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0382,40,23,12,171.99,51,0.153,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0383,61,54,7,157.02,46,0.038,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0384,55,17,7,56.34,60,0.65,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0385,37,48,14,98.75,45,0.196,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0386,40,9,5,47.56,292,0.185,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0387,62,40,15,58.51,24,0.072,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0388,69,45,15,126.87,19,0.234,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0389,33,15,3,96.53,126,0.331,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0390,67,18,0,112.94,106,0.445,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0391,59,19,5,40.48,331,0.651,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0392,25,39,24,98.36,9,0.105,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0393,67,9,10,144.62,48,0.14,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0394,38,23,3,26.38,278,0.201,5,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0395,18,34,29,132.53,36,0.112,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0396,25,14,2,48.28,159,0.443,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0397,46,6,1,50.45,262,0.297,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0398,49,38,29,225.31,59,0.195,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0399,55,4,0,84.28,150,0.66,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0400,22,21,7,91.77,223,0.371,1,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0401,64,24,9,52.55,48,0.21,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0402,39,3,3,57.72,286,0.361,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0403,64,6,11,109.11,53,0.209,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0404,51,14,4,63.45,286,0.412,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0405,18,32,25,147.54,42,0.021,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0406,43,17,0,38.07,243,0.66,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0407,60,11,8,50.03,45,0.118,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0408,27,45,21,113.97,26,0.227,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0409,47,6,7,52.62,65,0.352,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0410,67,53,28,123.17,39,0.072,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0411,35,40,13,81.82,29,0.125,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0412,34,16,3,80.82,347,0.423,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0413,43,19,0,64.46,247,0.529,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0414,25,21,8,232.24,7,0.173,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0415,64,48,15,200.01,37,0.19,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0416,57,15,25,146.07,53,0.213,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0417,66,30,10,247.56,18,0.243,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0418,29,25,12,137.71,23,0.067,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0419,44,36,25,52.23,44,0.179,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0420,25,20,6,55.48,302,0.419,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0421,42,13,2,60.0,319,0.398,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0422,63,7,6,25.74,282,0.26,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0423,21,7,4,238.99,4,0.248,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0424,50,27,14,201.04,51,0.182,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0425,18,56,24,96.34,44,0.238,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0426,36,42,18,164.07,47,0.209,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0427,48,13,5,191.5,35,0.226,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0428,33,20,4,61.93,240,0.574,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0429,31,19,10,225.14,27,0.115,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0430,70,8,24,148.19,26,0.063,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0431,65,55,15,202.68,52,0.093,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0432,22,4,7,20.74,198,0.576,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0433,58,24,21,156.07,43,0.131,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0434,43,56,6,64.1,16,0.126,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0435,45,23,10,66.49,41,0.131,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0436,19,57,14,151.2,3,0.244,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0437,67,21,21,96.46,32,0.228,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0438,23,14,4,62.07,48,0.596,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0439,26,38,9,191.8,20,0.092,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0440,50,54,8,46.82,14,0.106,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0441,58,17,29,165.01,32,0.09,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0442,42,9,7,78.21,115,0.23,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0443,65,16,15,243.45,47,0.131,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0444,30,10,29,141.68,6,0.143,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0445,26,4,2,65.69,312,0.437,5,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0446,70,4,2,67.51,55,0.515,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0447,30,8,2,58.61,76,0.36,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0448,48,2,7,116.67,101,0.546,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0449,58,38,20,130.37,51,0.109,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0450,28,10,5,107.26,59,0.074,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0451,21,22,2,106.3,63,0.448,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0452,51,19,25,80.16,13,0.122,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0453,55,10,5,169.24,32,0.089,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0454,63,16,7,74.97,314,0.38,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0455,21,38,9,48.63,1,0.174,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0456,55,55,13,112.93,13,0.192,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0457,36,53,28,95.7,54,0.061,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0458,23,46,26,184.08,11,0.012,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0459,51,24,28,239.25,53,0.212,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0460,35,27,24,96.29,8,0.002,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0461,30,10,26,210.41,25,0.234,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0462,58,7,19,51.63,40,0.157,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0463,40,35,17,153.01,32,0.08,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0464,36,52,10,54.82,24,0.062,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0465,62,16,1,105.79,319,0.452,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0466,28,9,26,200.93,14,0.059,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0467,18,38,20,178.17,45,0.034,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0468,41,3,4,32.91,309,0.672,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0469,24,25,29,175.98,36,0.042,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0470,42,1,3,98.0,327,0.632,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0471,38,12,25,189.93,20,0.148,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0472,32,9,5,42.75,345,0.669,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0473,18,28,26,148.6,15,0.009,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0474,29,4,0,53.27,252,0.296,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0475,24,28,13,150.92,53,0.007,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0476,32,17,3,54.3,167,0.616,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0477,38,59,13,164.42,41,0.08,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0478,36,34,10,141.32,28,0.199,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0479,46,8,3,37.92,248,0.226,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0480,42,34,18,42.11,42,0.113,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0481,50,29,10,80.92,44,0.128,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0482,66,23,18,143.18,46,0.178,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0483,49,15,6,239.61,33,0.068,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0484,66,46,22,120.56,46,0.03,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0485,52,13,13,129.12,14,0.139,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0486,61,12,3,92.05,180,0.54,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0487,55,34,6,166.8,48,0.111,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0488,43,15,9,102.77,14,0.162,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0489,28,15,1,23.94,212,0.205,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0490,52,9,3,22.18,222,0.593,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0491,25,11,9,242.86,18,0.136,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0492,63,10,16,67.43,7,0.185,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0493,31,33,22,118.09,15,0.176,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0494,27,46,6,45.43,24,0.134,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0495,19,10,11,86.57,49,0.17,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0496,63,23,11,203.9,51,0.218,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0497,26,31,26,82.25,55,0.108,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0498,20,25,29,56.81,13,0.103,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0499,38,19,1,96.19,279,0.668,2,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0500,43,4,7,109.33,363,0.565,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0501,25,32,7,57.8,56,0.018,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0502,65,54,22,209.6,15,0.223,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0503,19,17,24,202.01,57,0.008,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0504,23,22,3,58.92,352,0.533,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0505,45,8,16,219.45,35,0.19,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0506,70,15,11,183.47,24,0.238,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0507,46,3,7,53.58,120,0.544,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0508,43,22,1,81.51,189,0.363,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0509,42,12,3,112.69,273,0.266,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0510,29,21,6,207.81,29,0.083,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0511,22,7,19,146.78,23,0.023,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0512,51,29,12,88.91,45,0.141,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0513,65,9,0,47.87,305,0.404,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0514,54,1,6,115.89,312,0.521,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0515,32,27,24,245.96,49,0.153,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0516,61,31,28,72.7,54,0.184,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0517,53,48,10,87.39,55,0.192,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0518,32,6,6,47.9,77,0.182,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0519,60,22,7,60.5,258,0.699,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0520,65,34,9,79.25,53,0.238,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0521,40,52,5,54.0,30,0.216,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0522,23,43,12,249.7,53,0.074,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0523,63,6,0,28.26,83,0.621,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0524,67,8,6,35.45,144,0.212,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0525,61,19,1,63.96,217,0.341,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0526,60,59,8,216.74,16,0.144,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0527,62,25,15,156.47,51,0.146,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0528,38,49,4,229.34,6,0.187,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0529,40,24,13,234.5,55,0.127,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0530,60,3,5,50.32,111,0.61,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0531,33,8,1,116.66,241,0.239,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0532,64,14,0,114.47,186,0.62,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0533,70,3,1,53.49,67,0.528,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0534,32,35,27,226.54,12,0.029,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0535,42,13,7,110.96,286,0.607,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0536,53,20,7,20.62,281,0.381,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0537,28,17,1,101.07,98,0.257,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0538,68,8,15,209.04,59,0.012,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0539,32,11,28,243.14,29,0.176,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0540,21,20,20,96.41,30,0.213,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0541,38,14,4,116.07,142,0.593,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0542,30,15,17,58.08,22,0.232,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0543,39,14,19,157.42,33,0.148,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0544,36,38,17,145.58,58,0.158,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0545,51,37,12,70.33,53,0.211,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0546,31,53,7,132.83,39,0.074,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0547,21,11,28,110.16,47,0.089,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0548,65,46,26,149.58,29,0.226,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0549,70,41,14,162.99,22,0.225,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0550,69,17,0,73.82,144,0.532,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0551,63,34,18,199.81,13,0.225,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0552,44,11,3,60.56,245,0.632,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0553,46,6,14,116.92,24,0.206,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0554,64,24,28,51.12,15,0.102,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0555,45,9,1,105.33,289,0.315,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0556,52,30,16,240.59,13,0.118,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0557,25,15,14,90.43,27,0.138,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0558,33,58,17,107.94,44,0.132,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0559,59,17,3,74.38,103,0.632,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0560,53,27,28,161.16,7,0.019,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0561,47,56,22,72.52,8,0.224,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0562,35,53,27,114.8,37,0.201,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0563,19,26,18,186.37,41,0.035,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0564,66,27,12,157.62,14,0.194,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0565,30,41,11,121.16,58,0.156,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0566,21,39,23,128.25,12,0.102,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0567,43,35,4,158.04,36,0.064,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0568,42,30,7,41.23,52,0.215,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0569,47,19,0,63.18,113,0.154,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0570,28,33,28,225.06,17,0.137,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0571,24,6,5,56.35,40,0.152,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0572,48,14,2,99.4,74,0.419,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0573,61,50,6,233.21,29,0.118,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0574,27,9,29,96.84,27,0.048,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0575,56,8,0,101.0,133,0.312,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0576,30,12,3,43.83,252,0.458,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0577,48,14,19,225.16,34,0.228,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0578,24,12,3,70.45,310,0.242,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0579,66,24,19,195.31,24,0.052,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0580,59,6,10,58.19,21,0.162,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0581,59,15,16,180.52,33,0.218,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0582,53,13,4,71.11,332,0.259,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0583,37,14,8,138.85,1,0.217,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0584,21,50,28,50.32,41,0.134,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0585,24,51,23,80.12,3,0.188,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0586,18,47,25,206.01,44,0.035,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0587,61,37,21,135.33,51,0.087,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0588,62,37,18,103.35,15,0.097,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0589,59,11,21,120.64,31,0.128,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0590,64,53,5,219.42,54,0.232,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0591,30,43,13,197.29,16,0.219,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0592,39,22,26,97.19,10,0.034,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0593,38,15,16,64.68,54,0.043,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0594,39,55,21,92.92,29,0.089,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0595,45,17,4,59.45,272,0.452,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0596,26,59,15,162.13,59,0.154,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0597,43,55,18,152.03,6,0.226,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0598,26,40,16,165.24,29,0.241,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0599,32,57,21,116.87,17,0.163,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0600,27,26,18,209.49,53,0.21,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0601,41,30,28,149.89,22,0.131,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0602,59,33,26,64.52,24,0.052,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0603,25,52,14,67.1,17,0.131,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0604,41,20,22,152.74,21,0.139,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0605,33,9,6,236.68,51,0.186,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0606,66,34,10,104.75,50,0.055,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0607,43,14,24,222.6,11,0.092,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0608,44,32,29,200.46,56,0.091,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0609,54,31,17,92.04,7,0.24,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0610,21,24,17,47.63,42,0.111,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0611,67,33,25,61.39,39,0.189,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0612,41,12,2,58.63,252,0.15,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0613,36,48,15,81.93,44,0.066,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0614,53,46,27,117.97,48,0.143,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0615,56,9,6,69.1,121,0.207,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0616,27,7,7,52.07,205,0.281,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0617,42,25,22,63.78,18,0.236,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0618,35,50,14,125.34,35,0.054,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0619,36,10,1,117.49,135,0.175,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0620,53,44,25,153.57,15,0.223,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0621,27,54,26,211.86,5,0.212,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0622,50,58,27,76.05,13,0.248,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0623,67,28,25,209.64,51,0.17,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0624,22,52,22,185.5,12,0.234,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0625,64,37,21,156.73,55,0.207,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0626,66,57,15,186.9,21,0.211,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0627,52,52,26,126.52,37,0.142,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0628,61,38,4,69.06,6,0.096,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0629,51,51,22,179.81,7,0.234,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0630,50,10,23,150.18,26,0.108,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0631,38,48,20,174.27,42,0.135,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0632,34,20,4,93.96,360,0.515,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0633,39,39,29,230.44,8,0.141,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0634,65,45,6,163.35,9,0.118,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0635,54,16,5,57.93,27,0.012,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0636,32,55,6,134.46,4,0.221,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0637,52,8,11,198.83,21,0.111,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0638,45,38,19,206.77,31,0.147,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0639,24,16,9,143.87,21,0.035,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0640,49,21,16,227.9,40,0.001,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0641,28,23,26,96.21,25,0.061,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0642,27,35,25,126.23,39,0.176,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0643,26,53,25,228.71,15,0.025,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0644,31,15,19,228.21,53,0.227,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0645,30,23,19,184.0,35,0.054,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0646,42,1,7,32.56,340,0.636,5,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0647,19,24,16,58.64,43,0.045,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0648,52,41,17,221.65,41,0.003,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0649,24,15,5,41.35,82,0.598,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0650,38,51,15,77.45,57,0.219,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0651,35,8,26,90.27,42,0.154,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0652,20,15,26,127.77,47,0.047,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0653,59,43,25,92.75,28,0.071,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0654,56,6,24,107.32,14,0.119,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0655,58,32,29,68.35,4,0.239,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0656,66,51,11,102.2,53,0.062,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0657,28,13,24,160.18,20,0.183,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0658,56,56,28,132.79,34,0.11,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0659,41,51,12,112.81,12,0.074,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0660,63,47,4,196.75,33,0.114,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0661,36,22,9,227.64,24,0.018,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0662,21,23,4,70.59,134,0.205,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0663,43,11,22,109.72,5,0.061,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0664,55,48,26,196.33,38,0.181,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0665,59,30,14,71.92,30,0.017,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0666,49,44,14,67.37,24,0.239,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0667,56,54,26,112.58,43,0.048,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0668,62,33,16,209.62,40,0.221,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0669,63,38,14,91.73,7,0.202,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0670,53,59,21,53.28,36,0.242,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0671,57,42,26,67.66,38,0.119,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0672,54,9,7,60.92,164,0.676,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0673,50,23,4,173.09,52,0.093,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0674,53,26,24,93.17,15,0.046,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0675,20,7,28,156.61,46,0.111,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0676,26,16,6,50.41,233,0.456,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0677,25,43,26,177.64,12,0.246,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0678,50,45,16,88.97,29,0.024,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0679,23,1,3,64.63,293,0.405,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0680,58,7,0,92.7,120,0.199,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0681,56,2,6,89.29,181,0.485,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0682,21,42,22,43.39,29,0.166,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0683,30,20,18,118.26,45,0.029,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0684,66,33,11,113.86,43,0.139,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0685,19,5,6,80.97,338,0.443,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0686,22,39,13,55.27,21,0.235,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0687,61,27,10,205.93,15,0.191,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0688,44,16,21,85.73,14,0.243,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0689,49,20,6,76.83,62,0.254,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0690,38,9,23,208.67,44,0.071,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0691,25,27,9,157.99,16,0.049,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0692,55,12,12,195.59,15,0.003,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0693,25,48,24,178.99,42,0.061,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0694,67,59,16,114.66,4,0.17,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0695,20,29,28,209.86,27,0.058,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0696,61,9,24,101.89,23,0.127,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0697,20,33,29,159.95,29,0.222,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0698,39,20,11,196.53,41,0.173,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0699,23,6,19,119.58,53,0.099,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0700,19,8,16,103.58,52,0.093,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0701,40,19,16,136.46,9,0.114,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0702,61,43,20,211.77,53,0.044,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0703,19,55,26,235.28,57,0.159,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0704,55,6,23,154.47,56,0.091,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0705,34,43,8,178.91,52,0.213,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0706,52,6,5,66.4,131,0.35,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0707,51,26,24,60.69,43,0.153,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0708,40,4,4,112.77,73,0.38,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0709,47,34,12,188.87,53,0.052,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0710,69,10,5,212.99,42,0.194,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0711,25,18,0,30.62,92,0.576,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0712,39,15,29,127.17,5,0.056,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0713,61,33,21,58.76,5,0.049,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0714,53,26,12,131.93,11,0.041,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0715,22,55,9,88.45,41,0.194,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0716,30,4,2,84.39,145,0.341,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0717,46,14,5,103.43,115,0.408,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0718,48,22,5,77.74,207,0.334,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0719,64,52,9,213.79,54,0.145,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0720,33,25,16,129.81,30,0.219,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0721,59,19,4,72.87,182,0.168,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0722,47,40,17,58.83,2,0.113,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0723,33,9,5,110.85,46,0.004,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0724,29,10,11,58.84,3,0.107,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0725,34,6,6,241.92,50,0.152,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0726,33,10,4,49.27,216,0.553,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0727,29,17,24,136.52,6,0.163,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0728,25,5,6,33.34,84,0.505,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0729,37,47,4,236.03,53,0.162,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0730,20,28,27,112.37,18,0.046,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0731,33,30,22,73.81,44,0.188,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0732,47,23,3,30.43,255,0.533,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0733,62,57,20,238.19,9,0.177,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0734,40,29,23,40.8,20,0.012,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0735,45,30,27,90.01,28,0.102,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0736,68,9,1,66.73,65,0.53,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0737,57,51,6,75.93,18,0.057,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0738,22,13,6,84.96,77,0.359,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0739,37,37,7,159.74,3,0.158,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0740,57,10,28,220.99,9,0.147,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0741,61,41,16,140.19,36,0.088,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0742,18,51,20,248.86,31,0.121,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0743,47,47,14,182.63,49,0.149,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0744,38,54,5,55.56,17,0.118,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0745,37,47,28,248.49,55,0.175,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0746,23,5,5,33.57,357,0.184,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0747,39,21,5,100.35,34,0.051,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0748,35,38,22,157.15,41,0.053,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0749,25,17,7,114.3,68,0.335,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0750,56,26,22,58.16,5,0.075,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0751,49,14,28,40.3,15,0.187,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0752,50,13,3,91.04,203,0.178,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0753,70,56,25,215.74,3,0.051,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0754,33,50,22,160.19,19,0.24,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0755,29,40,12,249.83,28,0.126,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0756,55,19,5,83.91,199,0.229,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0757,69,27,13,98.9,38,0.177,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0758,51,46,22,73.55,4,0.181,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0759,31,2,7,46.36,269,0.592,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0760,53,13,3,47.91,261,0.249,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0761,50,47,19,206.5,45,0.002,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0762,40,28,15,230.21,59,0.179,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0763,67,22,11,244.77,45,0.086,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0764,62,17,26,88.78,59,0.197,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0765,19,28,21,225.07,11,0.085,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0766,58,21,5,108.93,37,0.205,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0767,38,12,3,117.56,62,0.368,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0768,19,11,2,26.53,270,0.295,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0769,44,27,9,173.58,17,0.085,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0770,26,4,2,84.63,115,0.424,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0771,18,34,29,130.26,1,0.087,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0772,28,1,3,32.83,289,0.283,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0773,20,42,12,194.73,47,0.024,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0774,69,28,19,135.22,26,0.088,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0775,40,15,7,111.18,311,0.575,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0776,43,37,10,51.5,31,0.017,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0777,21,51,13,114.55,26,0.236,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0778,35,57,13,141.2,23,0.247,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0779,23,52,28,145.66,30,0.022,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0780,52,53,23,106.35,10,0.073,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0781,39,28,21,193.14,8,0.093,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0782,60,50,27,223.7,44,0.194,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0783,32,22,23,237.13,25,0.149,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0784,39,45,12,209.07,22,0.161,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0785,54,26,18,218.62,15,0.189,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0786,69,5,1,84.11,219,0.647,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0787,59,42,11,213.44,41,0.208,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0788,29,11,12,103.74,56,0.176,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0789,64,49,16,123.68,57,0.144,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0790,66,5,3,117.26,106,0.528,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0791,59,35,29,138.15,20,0.175,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0792,55,27,7,99.97,41,0.05,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0793,35,59,20,241.94,47,0.107,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0794,62,38,19,105.7,23,0.124,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0795,52,35,18,60.59,53,0.014,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0796,47,21,4,91.53,294,0.364,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0797,41,2,7,46.81,57,0.558,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0798,59,37,23,63.21,2,0.174,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0799,47,47,8,86.07,58,0.127,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0800,31,13,5,85.55,155,0.477,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0801,23,19,8,130.98,14,0.231,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0802,20,15,23,207.94,8,0.213,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0803,33,52,18,195.29,38,0.131,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0804,24,56,21,129.53,12,0.057,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0805,69,41,18,110.08,26,0.03,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0806,31,39,5,106.46,27,0.091,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0807,26,7,5,27.7,208,0.516,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0808,32,5,3,87.08,213,0.307,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0809,38,33,13,42.69,46,0.242,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0810,52,16,16,207.06,53,0.144,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0811,19,9,3,62.13,315,0.16,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0812,44,14,7,103.88,104,0.391,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0813,19,52,11,89.47,28,0.119,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0814,52,6,1,44.32,279,0.416,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0815,35,17,6,75.06,209,0.426,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0816,31,59,17,189.05,51,0.217,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0817,37,20,12,141.27,18,0.073,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0818,35,33,24,149.27,52,0.032,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0819,27,29,14,244.8,34,0.214,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0820,42,13,6,242.81,32,0.147,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0821,19,20,2,24.88,267,0.442,1,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0822,42,14,13,210.33,25,0.234,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0823,50,52,16,81.42,26,0.013,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0824,53,38,7,84.84,39,0.125,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0825,48,38,27,181.98,8,0.094,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0826,31,11,1,29.14,178,0.287,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0827,18,8,15,235.62,54,0.198,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0828,63,15,8,58.69,47,0.07,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0829,33,45,13,147.42,42,0.139,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0830,63,52,27,232.89,22,0.177,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0831,69,47,12,229.86,29,0.034,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0832,20,6,23,72.87,33,0.204,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0833,52,34,10,116.99,38,0.152,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0834,58,55,5,170.02,45,0.237,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0835,23,39,25,73.47,46,0.085,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0836,42,56,27,243.28,35,0.027,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0837,30,18,2,77.28,85,0.172,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0838,70,59,10,75.06,3,0.021,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0839,51,6,11,65.44,19,0.242,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0840,25,39,10,57.94,10,0.01,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0841,38,34,24,230.98,27,0.188,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0842,51,53,26,80.66,15,0.131,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0843,21,52,17,127.42,11,0.092,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0844,42,3,4,93.52,288,0.4,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0845,32,53,22,165.79,26,0.156,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0846,21,54,8,55.06,59,0.146,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0847,62,58,26,87.62,24,0.07,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0848,29,20,1,87.52,260,0.369,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0849,49,44,21,230.77,32,0.076,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0850,49,29,23,204.07,37,0.112,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0851,45,31,15,44.07,4,0.136,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0852,30,22,26,108.67,13,0.025,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0853,48,12,20,171.87,9,0.233,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0854,31,8,5,105.86,190,0.43,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0855,37,10,5,231.01,49,0.02,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0856,35,31,28,173.12,34,0.097,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0857,46,54,16,55.1,56,0.15,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0858,23,8,29,230.89,37,0.128,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0859,49,12,10,241.13,48,0.174,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0860,46,54,13,56.32,7,0.014,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0861,60,14,3,81.83,79,0.314,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0862,19,58,9,103.71,58,0.205,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0863,40,6,6,122.5,12,0.02,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0864,36,54,29,77.73,21,0.214,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0865,48,22,6,161.4,11,0.023,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0866,68,48,21,241.18,44,0.209,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0867,22,30,14,145.65,51,0.09,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0868,36,8,25,57.41,58,0.153,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0869,51,22,7,84.04,171,0.454,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0870,27,10,1,51.42,237,0.277,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0871,42,58,22,219.74,14,0.054,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0872,19,48,25,131.28,34,0.032,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0873,28,37,22,80.5,34,0.078,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0874,67,31,18,80.13,25,0.129,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0875,48,21,19,201.44,4,0.147,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0876,32,30,27,95.77,52,0.197,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0877,26,59,12,201.12,55,0.164,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0878,40,33,7,83.24,26,0.152,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0879,36,14,18,107.55,16,0.103,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0880,26,6,28,137.75,10,0.118,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0881,52,34,15,238.07,45,0.104,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0882,38,27,26,235.66,2,0.211,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0883,26,21,6,83.44,35,0.058,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0884,45,46,26,115.23,19,0.001,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0885,63,7,0,34.66,93,0.623,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0886,68,49,20,147.1,19,0.051,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0887,24,56,22,136.72,59,0.223,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0888,33,59,9,229.16,53,0.215,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0889,33,46,7,235.3,52,0.019,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0890,50,12,10,120.55,51,0.027,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0891,21,19,22,143.26,8,0.124,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0892,21,15,2,50.95,125,0.243,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0893,56,5,4,64.8,80,0.545,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0894,57,24,19,40.77,3,0.179,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0895,34,7,18,107.21,38,0.149,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0896,54,46,25,128.57,29,0.081,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0897,56,50,11,88.24,15,0.006,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0898,69,9,2,55.45,155,0.226,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0899,46,8,11,47.93,23,0.054,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0900,69,16,21,175.11,18,0.209,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0901,53,58,19,95.13,46,0.105,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0902,55,51,23,50.99,19,0.144,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0903,56,35,22,88.51,28,0.218,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0904,67,45,13,208.4,26,0.216,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0905,54,23,20,218.81,10,0.093,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0906,69,2,4,110.7,171,0.408,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0907,52,14,2,36.87,249,0.581,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0908,24,7,10,245.35,55,0.108,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0909,44,37,13,82.12,2,0.048,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0910,45,13,5,85.23,3,0.226,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0911,39,27,7,101.29,7,0.05,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0912,31,11,28,76.28,55,0.006,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0913,24,17,9,119.67,16,0.005,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0914,54,52,27,231.28,31,0.156,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0915,39,45,21,169.22,10,0.165,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0916,22,41,26,126.51,19,0.078,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0917,19,20,9,236.23,28,0.08,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0918,44,2,2,62.29,202,0.296,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0919,38,13,0,99.56,216,0.528,1,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0920,55,54,20,158.84,19,0.015,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0921,32,6,6,33.03,201,0.319,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0922,38,23,27,48.31,23,0.056,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0923,27,2,2,39.72,208,0.663,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0924,40,8,4,29.76,191,0.34,1,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0925,56,50,22,186.59,13,0.193,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0926,22,59,5,174.01,43,0.056,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0927,18,20,6,107.32,11,0.02,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0928,30,25,14,59.64,48,0.219,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0929,38,34,9,129.69,15,0.215,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0930,43,47,17,67.04,17,0.101,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0931,67,34,22,239.0,54,0.176,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0932,62,2,0,88.27,294,0.259,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0933,38,13,3,82.87,234,0.467,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0934,70,8,24,200.92,19,0.079,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0935,35,59,25,144.57,4,0.131,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0936,54,19,27,105.11,22,0.121,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0937,62,45,10,210.51,22,0.088,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0938,49,8,6,76.95,172,0.637,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0939,53,57,22,181.33,37,0.041,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0940,34,16,23,49.86,39,0.037,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0941,52,36,19,158.93,34,0.144,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0942,66,48,25,200.29,33,0.164,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0943,28,37,10,68.67,44,0.049,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0944,38,21,5,118.0,73,0.571,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0945,69,35,16,225.32,40,0.237,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0946,70,48,4,44.23,33,0.062,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0947,43,7,11,198.07,12,0.167,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0948,21,9,6,99.86,266,0.587,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0949,51,21,0,30.7,159,0.406,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0950,69,33,7,41.49,28,0.234,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0951,65,36,6,212.07,10,0.184,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0952,35,39,6,115.56,22,0.114,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0953,57,20,25,153.56,17,0.142,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0954,52,19,7,63.01,343,0.351,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0955,58,30,11,187.55,3,0.148,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0956,46,41,10,240.76,7,0.22,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0957,69,13,4,151.58,44,0.089,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0958,46,14,19,123.94,8,0.075,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0959,55,42,9,240.28,20,0.053,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0960,59,53,10,174.84,12,0.009,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0961,38,50,15,102.61,35,0.011,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0962,59,44,26,66.56,17,0.218,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0963,30,37,12,216.94,28,0.17,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0964,66,57,14,116.06,41,0.165,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0965,58,22,13,178.7,10,0.154,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0966,34,40,24,138.87,22,0.212,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0967,26,42,4,81.78,38,0.12,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0968,58,24,21,166.35,57,0.218,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0969,18,49,7,52.74,33,0.09,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0970,19,34,8,126.8,22,0.232,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0971,65,12,12,154.79,44,0.175,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0972,46,15,0,57.53,139,0.378,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0973,50,14,6,197.22,13,0.141,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0974,27,33,19,213.86,27,0.133,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0975,67,11,8,201.96,15,0.034,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0976,57,34,19,48.15,22,0.148,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0977,38,22,6,80.77,30,0.079,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0978,45,21,23,152.69,43,0.013,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0979,28,28,18,236.31,40,0.237,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0980,51,36,6,215.34,37,0.16,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0981,25,8,23,216.93,34,0.219,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0982,39,2,2,110.96,256,0.693,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0983,25,31,19,130.18,34,0.089,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0984,66,41,20,138.85,58,0.128,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0985,32,47,27,73.05,48,0.169,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0986,34,42,23,46.52,53,0.24,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0987,40,58,26,238.85,35,0.063,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0988,41,27,21,90.55,42,0.219,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0989,62,47,21,90.39,19,0.231,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0990,36,17,2,111.58,323,0.478,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0991,22,18,6,70.29,348,0.403,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0992,49,18,21,161.74,33,0.099,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0993,61,16,18,180.08,44,0.238,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0994,18,59,18,231.43,28,0.176,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0995,40,21,9,112.58,37,0.011,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0996,54,13,18,170.52,48,0.227,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0997,25,8,4,49.94,122,0.259,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C0998,30,45,7,79.22,36,0.115,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C0999,25,6,6,47.17,285,0.585,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1000,40,7,11,201.02,24,0.037,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1001,60,35,18,113.63,21,0.117,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1002,18,35,6,119.13,2,0.208,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1003,62,1,2,54.22,280,0.514,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1004,68,15,16,40.05,44,0.068,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1005,41,19,2,82.97,244,0.642,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1006,52,16,5,83.73,30,0.104,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1007,41,20,27,92.6,12,0.182,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1008,34,12,7,118.62,65,0.215,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1009,22,22,23,98.73,12,0.236,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1010,37,31,20,80.22,51,0.152,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1011,38,7,16,145.9,57,0.064,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1012,57,15,6,25.66,175,0.551,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1013,48,19,5,32.04,192,0.596,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1014,63,56,18,56.49,24,0.144,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1015,53,31,15,114.84,24,0.174,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1016,28,17,3,69.67,206,0.312,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1017,69,23,28,155.65,11,0.178,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1018,32,37,5,211.53,13,0.092,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1019,36,12,5,90.86,115,0.374,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1020,24,43,25,206.46,8,0.01,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1021,68,52,10,166.8,10,0.097,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1022,45,8,26,143.6,8,0.102,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1023,68,23,4,83.73,65,0.427,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1024,60,1,0,27.07,126,0.505,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1025,22,23,7,56.15,54,0.685,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1026,22,6,11,71.97,7,0.164,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1027,47,15,4,119.62,307,0.466,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1028,49,23,7,67.45,189,0.625,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1029,25,37,20,163.01,2,0.087,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1030,27,21,1,63.21,294,0.193,3,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1031,55,26,17,133.6,43,0.234,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1032,64,51,28,215.58,8,0.042,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1033,49,18,27,95.64,13,0.179,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1034,65,32,23,134.21,21,0.189,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1035,45,41,24,152.92,47,0.022,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1036,34,12,24,179.36,28,0.215,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1037,48,27,25,204.63,35,0.203,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1038,25,15,6,122.91,23,0.008,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1039,57,44,8,175.67,46,0.023,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1040,42,58,19,71.63,15,0.012,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1041,26,20,21,235.86,2,0.084,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1042,19,20,5,43.65,293,0.651,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1043,32,9,20,193.2,12,0.133,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1044,67,37,14,44.27,57,0.067,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1045,20,12,4,52.0,101,0.434,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1046,66,11,19,142.29,36,0.092,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1047,53,29,29,224.43,3,0.011,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1048,21,25,26,150.72,5,0.075,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1049,31,5,4,105.16,363,0.199,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1050,58,25,7,141.6,57,0.102,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1051,58,16,2,60.68,45,0.355,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1052,42,38,10,65.15,19,0.033,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1053,67,9,3,34.39,240,0.455,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1054,27,3,6,20.86,177,0.383,6,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1055,38,15,5,22.0,130,0.461,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1056,53,42,10,231.27,54,0.095,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1057,29,18,2,65.54,323,0.665,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1058,44,11,8,149.25,14,0.18,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1059,57,26,8,182.19,28,0.098,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1060,19,37,23,203.49,27,0.226,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1061,30,9,7,91.81,219,0.592,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1062,70,7,4,64.27,295,0.251,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1063,49,9,2,93.22,65,0.313,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1064,48,51,8,144.49,36,0.238,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1065,33,55,11,72.52,38,0.199,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1066,49,53,12,78.41,56,0.01,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1067,49,11,8,116.66,25,0.083,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1068,51,30,13,130.81,22,0.118,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1069,28,51,28,170.87,48,0.079,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1070,27,45,5,55.63,39,0.175,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1071,32,34,12,145.78,47,0.207,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1072,34,12,14,78.35,30,0.183,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1073,57,45,7,160.53,21,0.247,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1074,35,18,25,173.85,30,0.068,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1075,26,22,7,64.81,169,0.355,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1076,42,23,25,195.04,31,0.192,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1077,57,7,5,110.48,57,0.091,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1078,31,13,26,200.67,52,0.184,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1079,42,16,9,130.88,26,0.026,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1080,67,23,5,119.56,310,0.615,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1081,39,13,4,68.02,315,0.15,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1082,69,43,21,43.86,21,0.073,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1083,47,53,10,177.34,1,0.164,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1084,37,9,1,111.68,229,0.33,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1085,38,8,4,100.08,259,0.65,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1086,61,17,4,58.02,21,0.008,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1087,49,48,27,59.1,46,0.108,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1088,68,36,7,233.88,9,0.142,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1089,63,3,4,69.24,336,0.666,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1090,66,37,21,66.69,47,0.232,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1091,38,12,5,66.39,92,0.267,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1092,52,8,4,164.42,31,0.188,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1093,49,50,13,215.47,39,0.11,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1094,47,32,12,49.17,59,0.187,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1095,56,40,26,89.69,54,0.051,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1096,66,36,7,226.85,22,0.093,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1097,29,20,9,41.92,12,0.159,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1098,58,21,19,82.29,55,0.005,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1099,64,21,2,32.94,252,0.201,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1100,35,54,26,168.81,53,0.209,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1101,38,40,21,94.95,16,0.1,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1102,30,13,3,82.3,306,0.609,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1103,38,17,6,64.69,303,0.641,7,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1104,25,22,6,97.8,352,0.603,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1105,63,22,0,42.05,118,0.207,7,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1106,57,59,16,127.34,40,0.081,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1107,63,16,27,191.27,14,0.17,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1108,24,12,7,112.66,298,0.317,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1109,40,53,25,125.69,42,0.041,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1110,61,58,16,80.17,30,0.077,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1111,49,10,1,71.73,294,0.522,5,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1112,28,27,8,230.7,52,0.172,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1113,39,43,14,208.92,26,0.246,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1114,39,36,10,53.82,53,0.192,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1115,60,19,13,185.44,45,0.235,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1116,42,29,20,160.1,29,0.054,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1117,39,55,18,230.57,19,0.193,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1118,45,17,5,116.58,289,0.309,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1119,46,37,26,152.15,8,0.168,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1120,30,41,25,224.69,23,0.117,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1121,35,10,4,44.55,60,0.298,2,Platinum,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1122,19,3,3,91.76,86,0.431,6,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1123,46,3,1,97.68,154,0.392,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1124,38,15,4,87.34,322,0.432,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1125,32,8,7,108.15,53,0.152,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1126,69,21,6,238.48,35,0.092,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1127,44,10,10,99.36,32,0.104,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1128,67,26,27,136.78,58,0.208,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1129,48,15,21,180.97,5,0.077,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1130,32,24,13,74.06,16,0.236,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1131,68,30,10,142.15,17,0.045,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1132,40,9,11,195.09,32,0.166,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1133,41,34,9,222.04,38,0.168,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1134,61,24,25,171.51,58,0.063,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1135,30,48,29,180.5,32,0.081,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1136,39,7,4,66.52,52,0.209,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1137,60,15,0,61.11,167,0.452,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1138,54,48,17,67.84,48,0.082,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1139,50,30,20,202.68,56,0.133,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1140,20,25,23,95.61,2,0.015,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1141,36,22,2,116.56,351,0.21,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1142,40,24,14,191.19,47,0.121,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1143,46,28,24,198.3,18,0.021,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1144,47,29,29,86.0,1,0.211,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1145,56,16,17,133.04,58,0.18,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1146,61,2,2,102.54,224,0.676,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1147,64,5,3,34.66,177,0.183,2,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1148,42,33,15,61.83,19,0.235,2,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1149,54,7,1,99.01,309,0.252,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1150,64,21,1,81.63,137,0.417,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1151,25,56,27,96.77,6,0.244,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1152,59,23,7,82.25,182,0.673,4,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1153,33,17,9,148.85,39,0.008,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1154,25,55,23,136.98,50,0.181,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1155,18,9,27,106.03,54,0.226,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1156,61,16,7,101.09,105,0.322,7,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1157,22,54,11,193.28,8,0.146,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1158,20,11,6,114.72,310,0.629,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1159,18,21,4,60.65,178,0.457,1,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1160,21,43,20,186.86,54,0.023,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1161,57,13,2,68.39,157,0.311,1,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1162,52,19,27,50.91,5,0.071,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1163,49,16,18,220.55,41,0.16,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1164,59,37,10,136.23,40,0.152,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1165,51,16,22,95.11,34,0.038,1,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1166,60,9,4,102.55,231,0.409,6,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1167,42,11,3,99.13,351,0.6,2,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1168,27,59,26,226.23,7,0.032,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1169,38,23,6,119.45,16,0.066,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1170,63,28,25,197.44,7,0.209,0,Platinum,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1171,56,16,14,60.33,27,0.082,0,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1172,44,13,3,115.23,223,0.369,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1173,44,49,22,248.25,14,0.235,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1174,19,10,12,201.79,44,0.057,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1175,58,28,13,84.21,33,0.097,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1176,65,46,5,145.3,33,0.152,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1177,30,9,3,84.52,215,0.484,5,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1178,26,46,19,126.01,20,0.225,2,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1179,69,2,0,116.04,103,0.626,5,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1180,53,15,26,201.96,47,0.194,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1181,39,15,3,34.31,63,0.504,4,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1182,59,24,20,233.67,7,0.006,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1183,43,6,9,164.44,32,0.096,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1184,29,4,6,113.23,341,0.637,4,Silver,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1185,34,9,26,145.41,3,0.178,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1186,31,9,1,102.27,219,0.66,2,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1187,31,20,18,157.58,29,0.011,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1188,51,45,17,142.15,24,0.209,2,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1189,70,17,27,146.04,22,0.062,2,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1190,37,27,25,77.05,6,0.108,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1191,28,27,6,210.67,48,0.167,1,Bronze,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1192,33,55,27,153.77,24,0.107,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1193,68,52,26,67.53,40,0.11,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1194,48,22,22,200.89,23,0.016,0,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1195,23,34,28,235.81,54,0.1,1,Gold,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1196,36,12,2,34.94,355,0.65,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1197,54,7,4,84.83,163,0.155,3,Gold,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1198,21,10,2,37.24,178,0.555,3,Bronze,Delivery was late and product quality was disappointing. Support did not help much.,1
+C1199,64,25,21,148.86,11,0.106,0,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
+C1200,21,55,4,63.65,32,0.176,1,Silver,Order arrived on time and quality is good. I am satisfied with the shopping experience.,0
