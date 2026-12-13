@@ -25,21 +25,29 @@ The dataset was created using a hybrid approach:
 
 ## 2. Generation Rules (Realistic Patterns)
 
-### If Churn = 1 (churned)
-- Higher `Days_Since_Last_Purchase`
+Churn labels were guided by behavioural **tendencies**, not hard non-overlapping cutoffs.
+In the final (v2) dataset, retained and churned customers **share overlapping feature ranges**,
+so no single rule cleanly separates the classes.
+
+### If Churn = 1 (churned) — typically
+- Higher `Days_Since_Last_Purchase` (but some churners may still have recent purchases)
 - Higher `Return_Rate`
 - Higher `Complaint_Count`
-- Lower `Purchase_Frequency`
+- Lower `Purchase_Frequency` (with occasional higher-frequency exceptions)
 - More likely lower membership tiers (Bronze/Silver)
-- Negative / dissatisfied `Customer_Feedback`
+- More often negative / dissatisfied `Customer_Feedback`
 
-### If Churn = 0 (retained)
-- Lower `Days_Since_Last_Purchase`
+### If Churn = 0 (retained) — typically
+- Lower `Days_Since_Last_Purchase` (with some inactive but still retained customers)
 - Lower `Return_Rate`
 - Lower `Complaint_Count`
 - Higher `Purchase_Frequency`
 - More likely higher membership tiers (Gold/Platinum)
-- Positive / neutral `Customer_Feedback`
+- More often positive / neutral `Customer_Feedback`
+
+### Why overlap matters
+v1 used nearly non-overlapping ranges (too easy for a Decision Tree).  
+v2 keeps the same directional patterns but adds realistic overlap, edge-case noise, and missing values so models can be compared fairly.
 
 ---
 
@@ -124,6 +132,8 @@ Where:
 4. No full customer journey: the dataset has no complete clickstream or multi-event timeline.
 5. Limited external validity: models trained on this data may not generalise to real business environments.
 6. Controlled class balance: the ~75/25 split was intentionally designed and may not match real churn rates.
+7. 7. v1 was overly separable by design; v2 was revised so later models can be compared meaningfully.
+8. Missing values and label noise are intentionally injected, not from a real CRM system.
 
 ## 5. Files Produced
 | File | Purpose |
@@ -133,3 +143,22 @@ Where:
 | `notebooks/dataset_simulation.ipynb` | Generation + merge workflow |
 | `docs/dataset_schema.md` | Schema documentation |
 | `docs/generation_rules_and_prompts.md` | Method, prompts, and limitations |
+
+## 6. Dataset Versions
+
+| Version | File | Why |
+|---|---|---|
+| v1 (too clean) | `data/ecommerce_churn_v1_clean.csv` | Strong class separation; models could score near-perfect with trivial splits |
+| v2 (official) | `data/ecommerce_churn.csv` | Overlapping distributions + noise + missing values for fair model comparison |
+
+## 7. Prompt D — Realistic variance revision
+
+```text
+the data created is too clean and consistent, since I want to train on different model on this assignment, I need variant to help me made the project and the result conclusion can you help me?
+```
+
+## 8. Changes introduced in v2
+- Overlapping feature ranges between Churn 0 and 1 (no trivial single-threshold split)
+- Edge-case / label noise (~7%): e.g. satisfied customers who still churn
+- Missing values: Average_Order_Value (~24), Return_Rate (~18)
+- Preserved: Customer_ID, Membership_Tier, Customer_Feedback, class balance (892 / 308)
