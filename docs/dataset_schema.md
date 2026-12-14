@@ -21,3 +21,7 @@ E-commerce customer churn prediction
 | Membership_Tier | category | Bronze / Silver / Gold / Platinum |
 | Customer_Feedback | text | Free-text review/complaint |
 | Churn | 0/1 | Target variable |
+
+## Data quality notes (v2)
+- Missing values present in `Average_Order_Value` and `Return_Rate` (for imputation practice)
+- Feature distributions between churn classes intentionally overlap
