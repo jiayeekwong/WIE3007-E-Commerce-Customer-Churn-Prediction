@@ -162,3 +162,48 @@ the data created is too clean and consistent, since I want to train on different
 - Edge-case / label noise (~7%): e.g. satisfied customers who still churn
 - Missing values: Average_Order_Value (~24), Return_Rate (~18)
 - Preserved: Customer_ID, Membership_Tier, Customer_Feedback, class balance (892 / 308)
+
+## 9. Changes introduced in v3
+
+### Problem in v2
+- **Feedback text:** Still assigned strictly by churn label (all 308 churners negative, all 892 retained customers positive).
+- **Effect:** `Sentiment_Score` predicted churn perfectly (AUC = 1.00), so models could not be compared meaningfully.
+
+### Fix
+Feedback was swapped between 77 churners (25%) and 77 retained customers.
+
+- **Silent churners:** Churners who leave without complaining. Fewer complaints on record makes selection more likely.
+- **Vocal loyal customers:** Retained customers who still complain. More complaints on record makes selection more likely.
+
+### Result
+
+| Check | v2 | v3 |
+|---|---|---|
+| Feedback tone alone predicts churn (AUC) | 1.000 | 0.832 |
+| Negative comments from retained customers | 0 | 77 |
+| Positive/neutral comments from churners | 0 | 77 |
+
+### Notes
+- **Unchanged from v2:** Numeric features, missing values, membership tiers and churn labels.
+- **Unique text:** All 1,200 Gemini comments are each used once; no new text was generated.
+- **Code:** Section "v3" at the end of `notebooks/dataset_simulation.ipynb` (seed 42, `SWAP_SHARE = 0.25`).
+- **Output:** `data/ecommerce_churn_v3.csv`, used as the input for feature engineering.
+- **`feedback_comments.csv`:** The `Churn` column now means the tone Gemini was asked to write, not the label of the customer who receives the comment.
+
+| Version | File | Why |
+|---|---|---|
+| v3 (proposed) | `data/ecommerce_churn_v3.csv` | v2 + feedback that no longer reveals the label |
+
+## 10. Prompt E — v3 leakage fix (Claude Code)
+
+- **AI tool used:** Claude Code (Claude Opus 5.5), run inside VS Code on the project repository.
+- **Context:** After training XGBoost on the engineered dataset, every metric was ~1.00.
+
+| Prompt | Outcome |
+|---|---|
+| "The recall accuracy is 1.00? is it possible?" | Found `Sentiment_Score` alone predicted churn perfectly (AUC = 1.00), i.e. target leakage |
+| "Do you involve the feedback dataset while training?" | Explained that the feedback enters the model through `Sentiment_Score` |
+| "What is the way we need to improve my model?" / "start with fixing the data" | Found feature engineering read the v1 file and v2 feedback still matched the label; implemented the feedback swap in section 9 after testing `SWAP_SHARE` from 0.15 to 0.30 |
+| "update the feature engineering notebook" | Switched input to v3, added recency cleaning and train-only median imputation, moved the split before feature creation |
+
+- **Human decisions:** The team member reviewed the diagnosis, approved fixing the data, and is responsible for checking the results before merging into `main`.
