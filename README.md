@@ -24,6 +24,7 @@ Customer churn prediction for e-commerce / online retail.
 ### Original Features
 
 | Feature | Description |
+|---|---|
 | `Customer_Age` | Age of the customer |
 | `Membership_Duration` | Duration of customer membership |
 | `Purchase_Frequency` | Customer purchasing frequency |
@@ -35,6 +36,7 @@ Customer churn prediction for e-commerce / online retail.
 ### Encoded Feature
 
 | Feature | Encoding |
+|---|---|
 | `Membership_Tier_Encoded` | Bronze = 0, Silver = 1, Gold = 2, Platinum = 3 |
 
 ### SLM-Generated Feature
@@ -68,6 +70,7 @@ Customer churn prediction for e-commerce / online retail.
 ## Datasets for Model Training
 
 | File | Description |
+|---|---|
 | `ecommerce_churn_v3.csv` | Final simulated dataset used for feature engineering |
 | `ecommerce_churn_v1_clean.csv` | Original dataset version kept for reference |
 | `ecommerce_churn_engineered.csv` | Final engineered dataset to be used for model training |
