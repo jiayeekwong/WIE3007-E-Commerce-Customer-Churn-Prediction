@@ -12,6 +12,8 @@ Customer churn prediction for e-commerce / online retail.
 
 ### Techniques Implemented
 
+- **Data Cleaning:** Capped inconsistent recency values at the customer's membership length.
+- **Missing Value Imputation:** Applied median imputation using training data only.
 - **AI-Enhanced Feature Extraction:** Used the pretrained CardiffNLP RoBERTa SLM to extract customer feedback sentiment.
 - **Feature Creation:** Created new behavioural features based on customer purchasing patterns, complaints and returns.
 - **Feature Encoding:** Applied ordinal encoding to membership tiers.
@@ -69,7 +71,8 @@ Customer churn prediction for e-commerce / online retail.
 
 | File | Description |
 |---|---|
-| `ecommerce_churn_v1_clean.csv` | Original cleaned dataset used for feature engineering |
+| `ecommerce_churn_v3.csv` | Final simulated dataset used for feature engineering |
+| `ecommerce_churn_v1_clean.csv` | Original dataset version kept for reference |
 | `ecommerce_churn_engineered.csv` | Final engineered dataset to be used for model training |
 | `train_test_split.csv` | Predefined training and testing assignments |
 | `feature_engineering.ipynb` | Complete feature engineering implementation |
@@ -90,3 +93,5 @@ Customer churn prediction for e-commerce / online retail.
 - Fit scalers using training data only.
 - No additional sentiment extraction or membership tier encoding is required.
 - Consider potential target leakage from simulated customer feedback when evaluating `Sentiment_Score`.
+- Sentiment leakage was reduced in v3. Refer to `docs/generation_rules_and_prompts.md` for details.
+- Missing values have already been imputed. No further imputation is required.
