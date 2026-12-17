@@ -16,8 +16,10 @@ The dataset was created using a hybrid approach:
 3. **Customer feedback text** was generated using **Google Gemini** and saved in `data/feedback_comments.csv`.
 4. Feedback was merged into the main dataset (`data/ecommerce_churn.csv`) by churn label.
 
-### Final dataset
-- File: `data/ecommerce_churn.csv`
+### Files used now
+- Feature engineering reads `data/ecommerce_churn_v3.csv`.
+- Modelling uses `data/ecommerce_churn_engineered.csv`.
+- `data/ecommerce_churn.csv` is v2. It is kept so the feedback swap can be reproduced.
 - Size: 1200 records
 - Target: `Churn` (0 = Retained, 1 = Churned)
 
@@ -138,7 +140,9 @@ Where:
 ## 5. Files Produced
 | File | Purpose |
 |---|---|
-| `data/ecommerce_churn.csv` | Final dataset for modelling / feature extraction |
+| `data/ecommerce_churn_v3.csv` | Input for feature engineering |
+| `data/ecommerce_churn_engineered.csv` | Dataset used for modelling |
+| `data/ecommerce_churn.csv` | v2 dataset, kept so the feedback swap can be reproduced |
 | `data/feedback_comments.csv` | Gemini-generated feedback source |
 | `notebooks/dataset_simulation.ipynb` | Generation + merge workflow |
 | `docs/dataset_schema.md` | Schema documentation |
@@ -149,7 +153,8 @@ Where:
 | Version | File | Why |
 |---|---|---|
 | v1 (too clean) | `data/ecommerce_churn_v1_clean.csv` | Strong class separation; models could score near-perfect with trivial splits |
-| v2 (official) | `data/ecommerce_churn.csv` | Overlapping distributions + noise + missing values for fair model comparison |
+| v2 | `data/ecommerce_churn.csv` | Pre-swap file. Overlapping distributions, noise, and missing values. Comments still match the churn label |
+| v3 | `data/ecommerce_churn_v3.csv` | Version read by feature engineering. v2 plus a feedback swap, so comments no longer reveal the label |
 
 ## 7. Prompt D — Realistic variance revision
 
@@ -192,7 +197,7 @@ Feedback was swapped between 77 churners (25%) and 77 retained customers.
 
 | Version | File | Why |
 |---|---|---|
-| v3 (proposed) | `data/ecommerce_churn_v3.csv` | v2 + feedback that no longer reveals the label |
+| v3 | `data/ecommerce_churn_v3.csv` | v2 + feedback that no longer reveals the label |
 
 ## 10. Prompt E — v3 leakage fix (Claude Code)
 
