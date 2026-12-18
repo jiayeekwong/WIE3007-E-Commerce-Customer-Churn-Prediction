@@ -1,0 +1,7 @@
+Metric,Value
+Accuracy,0.9
+Precision,0.8167
+Recall,0.7903
+F1-score,0.8033
+Best K,10
+Weighting Method,uniform
