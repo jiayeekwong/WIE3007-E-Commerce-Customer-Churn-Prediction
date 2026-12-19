@@ -1,0 +1,13 @@
+Feature,Importance
+Sentiment_Score,0.5217207836547274
+Estimated_Purchase_Value,0.15079483323167114
+Days_Since_Last_Purchase,0.14459686182666737
+Return_Rate,0.05005666592619844
+Membership_Duration,0.036950092764544626
+Estimated_Return_Count,0.028533837053601054
+Complaint_Rate,0.025256032775122665
+Average_Order_Value,0.012786591389891265
+Customer_Age,0.01134011386285044
+Membership_Tier_Encoded,0.008698361489721949
+Purchase_Frequency,0.006262820272599803
+Complaint_Count,0.003003005752404009

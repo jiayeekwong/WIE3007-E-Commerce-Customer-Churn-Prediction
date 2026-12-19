@@ -1,0 +1,73 @@
+|--- Sentiment_Score <= 0.018
+|   |--- Estimated_Purchase_Value <= 1566.495
+|   |   |--- Days_Since_Last_Purchase <= 27.500
+|   |   |   |--- Average_Order_Value <= 58.990
+|   |   |   |   |--- class: 1
+|   |   |   |--- Average_Order_Value >  58.990
+|   |   |   |   |--- Return_Rate <= 0.338
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Return_Rate >  0.338
+|   |   |   |   |   |--- class: 1
+|   |   |--- Days_Since_Last_Purchase >  27.500
+|   |   |   |--- Complaint_Rate <= 0.155
+|   |   |   |   |--- Estimated_Return_Count <= 1.580
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Estimated_Return_Count >  1.580
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Complaint_Rate >  0.155
+|   |   |   |   |--- Return_Rate <= 0.047
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Return_Rate >  0.047
+|   |   |   |   |   |--- class: 1
+|   |--- Estimated_Purchase_Value >  1566.495
+|   |   |--- Estimated_Purchase_Value <= 4976.475
+|   |   |   |--- Complaint_Count <= 0.500
+|   |   |   |   |--- Estimated_Return_Count <= 4.579
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Estimated_Return_Count >  4.579
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Complaint_Count >  0.500
+|   |   |   |   |--- class: 0
+|   |   |--- Estimated_Purchase_Value >  4976.475
+|   |   |   |--- class: 1
+|--- Sentiment_Score >  0.018
+|   |--- Days_Since_Last_Purchase <= 150.500
+|   |   |--- Return_Rate <= 0.517
+|   |   |   |--- Membership_Duration <= 1.500
+|   |   |   |   |--- Estimated_Purchase_Value <= 249.990
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Estimated_Purchase_Value >  249.990
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- Membership_Duration >  1.500
+|   |   |   |   |--- Estimated_Purchase_Value <= 82.255
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Estimated_Purchase_Value >  82.255
+|   |   |   |   |   |--- class: 0
+|   |   |--- Return_Rate >  0.517
+|   |   |   |--- Complaint_Rate <= 0.850
+|   |   |   |   |--- class: 1
+|   |   |   |--- Complaint_Rate >  0.850
+|   |   |   |   |--- Days_Since_Last_Purchase <= 92.500
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Days_Since_Last_Purchase >  92.500
+|   |   |   |   |   |--- class: 0
+|   |--- Days_Since_Last_Purchase >  150.500
+|   |   |--- Membership_Duration <= 17.500
+|   |   |   |--- Customer_Age <= 56.500
+|   |   |   |   |--- Purchase_Frequency <= 13.500
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Purchase_Frequency >  13.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- Customer_Age >  56.500
+|   |   |   |   |--- Membership_Duration <= 11.500
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Membership_Duration >  11.500
+|   |   |   |   |   |--- class: 1
+|   |   |--- Membership_Duration >  17.500
+|   |   |   |--- Estimated_Return_Count <= 2.082
+|   |   |   |   |--- class: 0
+|   |   |   |--- Estimated_Return_Count >  2.082
+|   |   |   |   |--- Membership_Tier_Encoded <= 1.500
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Membership_Tier_Encoded >  1.500
+|   |   |   |   |   |--- class: 0
