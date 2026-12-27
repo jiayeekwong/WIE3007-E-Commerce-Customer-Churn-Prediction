@@ -1,0 +1,9 @@
+Validation_Area,Finding,Status
+Model ranking,Random Forest achieved the highest F1-score of 0.8308.,Verified
+ROC-AUC,Logistic Regression achieved the highest ROC-AUC of 0.9490.,Verified
+Membership duration,Initial LLM response incorrectly described the direction and units.,Corrected through prompt refinement
+Sentiment contribution,"Accuracy, precision and F1 improved, while recall and ROC-AUC declined.",Verified
+Target leakage,Potential leakage was identified as a risk rather than a confirmed issue.,Requires further investigation
+Business recommendations,Proposed strategies and thresholds require real-world testing.,Provisional
+Hyperparameter differences,Independent tuning may contribute to observed sentiment experiment differences.,Verified
+Causality,Feature importance and ablation do not demonstrate causal relationships.,Qualified through human review

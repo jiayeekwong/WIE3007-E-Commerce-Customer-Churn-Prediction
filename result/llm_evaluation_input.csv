@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,True_Negatives,False_Positives,False_Negatives,True_Positives,Total_Customers,Missed_Churn_Rate
+Random Forest,0.9083,0.7941,0.871,0.8308,0.944,164,14,8,54,240,0.129
+XGBoost,0.9042,0.7826,0.871,0.8244,0.9442,163,15,8,54,240,0.129
+Logistic Regression,0.9083,0.8333,0.8065,0.8197,0.949,168,10,12,50,240,0.1935
+KNN,0.9,0.8167,0.7903,0.8033,0.9308,167,11,13,49,240,0.2097
+Decision Tree,0.8792,0.7797,0.7419,0.7603,0.7944,165,13,16,46,240,0.2581
