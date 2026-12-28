@@ -1,0 +1,13 @@
+Feature,Decision Tree,Random Forest,XGBoost,KNN,Logistic Regression,Average Rank
+Sentiment_Score,1.0,1.0,1.0,1.0,1.0,1.0
+Return_Rate,4.0,2.0,2.0,2.0,5.0,3.0
+Days_Since_Last_Purchase,3.0,3.0,4.0,11.0,4.0,5.0
+Estimated_Purchase_Value,2.0,5.0,5.0,7.0,8.0,5.4
+Membership_Tier_Encoded,10.0,9.0,7.0,3.0,2.0,6.2
+Membership_Duration,5.0,7.0,8.0,9.0,3.0,6.4
+Average_Order_Value,8.0,8.0,9.0,4.0,7.0,7.2
+Complaint_Rate,7.0,4.0,3.0,10.0,12.0,7.2
+Purchase_Frequency,11.0,6.0,6.0,8.0,6.0,7.4
+Estimated_Return_Count,6.0,11.0,12.0,6.0,9.0,8.8
+Customer_Age,9.0,12.0,11.0,5.0,11.0,9.6
+Complaint_Count,12.0,10.0,10.0,12.0,10.0,10.8

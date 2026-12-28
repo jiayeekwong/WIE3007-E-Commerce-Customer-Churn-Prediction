@@ -1,0 +1,13 @@
+Feature,importance,direction
+Sentiment_Score,0.227,higher -> more likely to stay
+Return_Rate,0.182,higher -> more likely to leave
+Days_Since_Last_Purchase,0.117,higher -> more likely to leave
+Complaint_Rate,0.116,higher -> more likely to leave
+Estimated_Purchase_Value,0.1,higher -> more likely to stay
+Purchase_Frequency,0.077,higher -> more likely to stay
+Membership_Duration,0.065,higher -> more likely to stay
+Average_Order_Value,0.031,higher -> more likely to stay
+Membership_Tier_Encoded,0.029,higher -> more likely to stay
+Complaint_Count,0.023,higher -> more likely to leave
+Estimated_Return_Count,0.018,higher -> more likely to stay
+Customer_Age,0.015,higher -> more likely to leave
